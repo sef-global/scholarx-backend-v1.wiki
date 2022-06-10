@@ -1,3 +1,4 @@
+This documentation is intended to show how to create and manage a program in this scholarX application.
 
 # Create a New Program
 [content here!]
