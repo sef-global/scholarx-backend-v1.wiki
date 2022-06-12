@@ -10,7 +10,7 @@ This documentation is designed to provide users with a thorough understanding of
 ## Create a New Program
 * The admin view before creating a new program is as follows. The user should click the **"Add program"** section to add a new program.
 
-![home page](https://res.cloudinary.com/dsxobn1ln/image/upload/v1655010362/ScholarX_Documentation/home_ca3axe.png)
+![home page](https://res.cloudinary.com/dsxobn1ln/image/upload/v1655012059/ScholarX_Documentation/home_r7urbp.png)
 
 * After clicking **"Add program,"** a popup box will appear, requesting you to fill in the new application's data.There are four primary sections that should be filled,
 
