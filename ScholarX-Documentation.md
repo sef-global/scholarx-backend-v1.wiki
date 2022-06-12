@@ -19,7 +19,7 @@ This documentation is designed to provide users with a thorough understanding of
 3. Image URL - An image to represent the program
 4. Landing page URL - A landing page URL to guide the users for further information 
 
-![new program box](https://res.cloudinary.com/dsxobn1ln/image/upload/v1655010394/ScholarX_Documentation/new_popup_tlkobo.png)
+![new program box](https://res.cloudinary.com/dsxobn1ln/image/upload/v1655012129/ScholarX_Documentation/new_popup_wt6bww.png)
 
 * After you've filled in all of the essential information, click the **"Save"** button, and a new program will be created for you.
 
