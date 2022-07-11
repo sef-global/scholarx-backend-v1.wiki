@@ -25,4 +25,4 @@ In this state, mentees can start sending their applications.
 
 ![3](https://user-images.githubusercontent.com/63200586/178187287-088c44dd-f91c-48ed-90d9-fb6eace8d8f5.png)
 
-**After filling all the fields mentee can click the “**Apply**” button.**
+* After filling all the fields mentee can click the “**Apply**” button.
