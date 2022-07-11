@@ -55,7 +55,8 @@ During this state, the admin can review the mentor application and approve or re
 * Admin can approve, reject or remove the applied mentors by clicking the respective buttons
 * After clicking the button mentioned above the state of the mentor will change from pending to the selected option
 
-<img width="1680" alt="Screenshot 2022-07-02 at 8 03 39 PM" src="https://user-images.githubusercontent.com/63200586/178184343-261d31b5-48f1-4b2e-a933-decf8aa3b031.png">
+<img width="1674" alt="asdpending mentors" src="https://user-images.githubusercontent.com/63200586/178185319-acbe0b02-1885-4a23-b111-491eb091a5ba.png">
+
 
 
 
@@ -69,7 +70,8 @@ During this state, the admin can review the mentee applications and assign them 
 * The admins can filter the applications of the mentees in the phrase.
 * Admin can access the manage mentees feature, which displays a list of all mentees.
 
-<img width="1680" alt="metee approval" src="https://user-images.githubusercontent.com/63200586/178184749-3500637a-a2bf-4dc5-85b1-6c08209099d9.png">
+<img width="1674" alt="metee approval" src="https://user-images.githubusercontent.com/63200586/178185145-8f41e553-bc21-4eef-9f84-181ce66844e6.png">
+
 
 * Admins will inspect each application and remove the incompleted applications from here.
 
