@@ -34,16 +34,8 @@ This documentation is designed to provide users with a thorough understanding of
 <img width="1680" alt="created" src="https://user-images.githubusercontent.com/63200586/178183825-10551016-e9e6-43e8-86b1-dd7c02b0002c.png">
 
 
-
-### Phase 1 - Created
-The program is in the created state.
-
-### Phase 2 - Mentor Application Period
-In this state, mentors can start sending their applications.
-
-### Phase 3 - Mentor approval period
+### Mentor approval period
 During this state, the admin can review the mentor application and approve or reject them.
-
 
 * Admin has to select the mentors from the mentor application pool
 * First, the admin has to click the “**Manage**” button of the application.
@@ -58,12 +50,7 @@ During this state, the admin can review the mentor application and approve or re
 <img width="1674" alt="asdpending mentors" src="https://user-images.githubusercontent.com/63200586/178185319-acbe0b02-1885-4a23-b111-491eb091a5ba.png">
 
 
-
-
-### Phase 4 - Mentee Application Period
-In this state, mentees can start sending their applications.
-
-### Phase 5 - Admin-Mentee Filtration Period
+### Admin-Mentee Filtration Period
 During this state, the admin can review the mentee applications and assign them to mentors for further review.
 
 
@@ -77,15 +64,14 @@ During this state, the admin can review the mentee applications and assign them 
 
 
 
-### Phase 6 - Mentee Approval Period
-[ content ]
 
-### Phase 7 - Wildcard period
-[ content ]
+### Wildcard period
+During this state, the admin can assign mentors for the mentees who are not approved by mentors.
 
-### Phase 8 - Ongoing
-[ content ]
+* In the admin's "Manage mentees" section admin can assign mentors for the mentees or reject the as in the below Image.
 
-### Phase 9 - Completed
-[ content ]
+<img width="1673" alt="12wild card" src="https://user-images.githubusercontent.com/63200586/178186426-33067103-4556-4eb9-bd28-e8c26e8a1839.png">
+
+
+
 
