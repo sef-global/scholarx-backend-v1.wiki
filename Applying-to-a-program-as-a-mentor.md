@@ -22,7 +22,7 @@ In this state, mentors can start sending their applications.
 
  
 
-### Mentee approving
+### Approving mentees
 During this state, mentors can review the mentor application and approve or reject them.
 
 * The mentor can click on the “**Manage**” button to manage the applied mentees.
