@@ -1,6 +1,6 @@
 
 
-### Mentor Application Period
+### Applying as a mentor
 In this state, mentors can start sending their applications.
 
 * The mentor can click the “**Apply as mentor**” button to apply for a program.
@@ -22,7 +22,7 @@ In this state, mentors can start sending their applications.
 
  
 
-### Mentee Approval Period
+### Mentee approving
 During this state, mentors can review the mentor application and approve or reject them.
 
 * The mentor can click on the “**Manage**” button to manage the applied mentees.
