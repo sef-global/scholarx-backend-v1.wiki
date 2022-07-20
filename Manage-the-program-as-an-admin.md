@@ -1,76 +1,12 @@
 
 This documentation is designed to provide users with a thorough understanding of the application and how it works. To effectively explain the application, the documentation will be broken into two sections:
 
-1. Create a New Program
+1. [Create a new program](https://github.com/sef-global/scholarx/wiki/Create-a-new-program)
 2. Manage Program
+     * [Approving mentors](https://github.com/sef-global/scholarx/wiki/Approving-mentors)
+     * [ Admin-Mentee Filtration](https://github.com/sef-global/scholarx/wiki/Admin-Mentee-Filtration)
+     * [Wildcard round](https://github.com/sef-global/scholarx/wiki/Wildcard-round)
 
-
-***
-
-## Create a New Program
-* The admin view before creating a new program is as follows. The user should click the **"Add program"** section to add a new program.
-
-![home page](https://res.cloudinary.com/dsxobn1ln/image/upload/v1655012059/ScholarX_Documentation/home_r7urbp.png)
-
-* After clicking **"Add program,"** a popup box will appear, requesting you to fill in the new application's data.There are four primary sections that should be filled,
-
-1. Title - The title of your new program
-2. Heading - A heading for the new program
-3. Image URL - An image to represent the program
-4. Landing page URL - A landing page URL to guide the users for further information 
-
-![new program box](https://res.cloudinary.com/dsxobn1ln/image/upload/v1655012129/ScholarX_Documentation/new_popup_wt6bww.png)
-
-* After you've filled in all of the essential information, click the **"Save"** button, and a new program will be created for you.
-
-
-***
-
-## Manage Program
-* Admin has the main responsibility of changing the states of the application according to the progress
-* To change the state admin has to click the “**Manage**” button on the application
-* In the following UI, the admin can change the states of the application by clicking the “**Change state**” button 
-
-<img width="1680" alt="created" src="https://user-images.githubusercontent.com/63200586/178183825-10551016-e9e6-43e8-86b1-dd7c02b0002c.png">
-
-
-### Approving mentors
-During this state, the admin can review the mentor application and approve or reject them.
-
-* Admin has to select the mentors from the mentor application pool
-* First, the admin has to click the “**Manage**” button of the application.
-
-<img width="884" alt="admin " src="https://user-images.githubusercontent.com/63200586/178184212-9bf0399b-52f1-4eb6-9aed-334e216da5c6.png">
-
-* Next, go to the “**Manage mentors**” to select the mentors for the application.  
-* All the applied mentors will be displayed in the user interface. 
-* Admin can approve, reject or remove the applied mentors by clicking the respective buttons
-* After clicking the button mentioned above the state of the mentor will change from pending to the selected option
-
-<img width="1674" alt="asdpending mentors" src="https://user-images.githubusercontent.com/63200586/178185319-acbe0b02-1885-4a23-b111-491eb091a5ba.png">
-
-
-### Admin-Mentee Filtration 
-During this state, the admin can review the mentee applications and assign them to mentors for further review.
-
-
-* The admins can filter the applications of the mentees in the phrase.
-* Admin can access the manage mentees feature, which displays a list of all mentees.
-
-<img width="1674" alt="metee approval" src="https://user-images.githubusercontent.com/63200586/178185145-8f41e553-bc21-4eef-9f84-181ce66844e6.png">
-
-
-* Admins will inspect each application and remove the incompleted applications from here.
-
-
-
-
-### Wildcard round
-During this state, the admin can assign mentors for the mentees who are not approved by mentors.
-
-* In the admin's "Manage mentees" section admin can assign mentors for the mentees or reject the as in the below Image.
-
-<img width="1673" alt="12wild card" src="https://user-images.githubusercontent.com/63200586/178186426-33067103-4556-4eb9-bd28-e8c26e8a1839.png">
 
 
 
