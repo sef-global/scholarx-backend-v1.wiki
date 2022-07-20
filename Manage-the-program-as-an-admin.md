@@ -34,7 +34,7 @@ This documentation is designed to provide users with a thorough understanding of
 <img width="1680" alt="created" src="https://user-images.githubusercontent.com/63200586/178183825-10551016-e9e6-43e8-86b1-dd7c02b0002c.png">
 
 
-### Mentor approval period
+### Approving mentors
 During this state, the admin can review the mentor application and approve or reject them.
 
 * Admin has to select the mentors from the mentor application pool
@@ -50,7 +50,7 @@ During this state, the admin can review the mentor application and approve or re
 <img width="1674" alt="asdpending mentors" src="https://user-images.githubusercontent.com/63200586/178185319-acbe0b02-1885-4a23-b111-491eb091a5ba.png">
 
 
-### Admin-Mentee Filtration Period
+### Admin-Mentee Filtration 
 During this state, the admin can review the mentee applications and assign them to mentors for further review.
 
 
@@ -65,7 +65,7 @@ During this state, the admin can review the mentee applications and assign them 
 
 
 
-### Wildcard period
+### Wildcard round
 During this state, the admin can assign mentors for the mentees who are not approved by mentors.
 
 * In the admin's "Manage mentees" section admin can assign mentors for the mentees or reject the as in the below Image.
