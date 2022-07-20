@@ -1,5 +1,5 @@
 
-### Mentee Application Period
+### Applying as a mentee
 In this state, mentees can start sending their applications.
 
 
